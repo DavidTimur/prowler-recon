@@ -1,0 +1,2 @@
+# Required for YAML inputs. JSON and JSONL use the standard library.
+PyYAML>=6.0

@@ -1,0 +1,3 @@
+{"event":"observation","timestamp":"2026-01-10T12:00:00Z","observation":{"url":"https://app.example.test/","status":200,"headers":{"Server":"nginx/1.24.0"}}}
+{"event":"observation","timestamp":"2026-01-11T12:00:00Z","observation":{"url":"https://app.example.test/","status":200,"headers":{"Server":"nginx/1.26.2"}}}
+{"dimension":"content_discovery","category":"endpoint","url":"https://app.example.test/api/orders/7","source_url":"https://app.example.test/static/orders.js","extraction_method":"fetch_call"}

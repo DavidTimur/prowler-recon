@@ -1,0 +1,8 @@
+{
+  "openapi": "3.1.0",
+  "info": {"version": "2026.1"},
+  "servers": [{"url": "https://app.example.test"}],
+  "paths": {
+    "/api/orders/{id}": {"get": {"operationId": "getOrder"}}
+  }
+}
